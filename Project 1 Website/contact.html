@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ikhayalam/contact-us.com</title>
+    <link rel="stylesheet" href="css/stylesheet.css">
+    <link rel="stylesheet" href="Style/NavCss.css">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+</head>
+
+<body>
+    <header class="top-navigation">
+        <img src="images/logo-no-background.png" alt="Ikhaya-img">
+        <h1><b>Ikhayalam</b></h1>
+        <div class="dropdown">
+            <button class="dropdown-button"><i class='bx bx-menu'></i></button>
+            <div class="dropdown-content">
+                <button class="close-dropdown"><i class='bx bx-x'></i></button>
+                <a href="index.html">Home</a>
+                <a href="donation.html">Donation</a>
+                <a href="Volunteer.html">Volunteer</a>
+                <a href="Project.html">Projects</a>
+                <a href="about.html">About-us</a>
+                <a href="contact.html">Contact-us</a>
+            </div>
+        </div>
+        </div>
+    </header>
+    <h1><u>Contact Us</u></h1>
+    
+    <section id="contact-form">
+        <h2>
+            Ikhayalam community development project
+            would love to hear from you!
+        </h2>
+        <form id="contactForm">
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name" required>
+
+            <label for="email">Email:</label>
+            <input type="text" id="email" name="email" required>
+
+            <label for="message">Message:</label>
+            <textarea type="text" id="message" name="message" required></textarea>
+
+            <button type="submit">Send Message</button>
+
+            <!--Success and Error Messages-->
+            <div class="form-success" style="display: none;">Thank you! Your form was successful,
+                We will get back to you as soon as we receive you message. </div>
+            <div class="form-error" style="display: none;">Something went wrong, Please fill in all the fields
+                correctly.</div>
+
+        </form>
+    </section>
+    <br>
+    <br>
+    <section id="submissionsDisplay">
+        <h2>--Submitted Messages--</h2>
+    </section>
+
+    <script src="js/script.js"></script>
+    <script src="Script/DropDown.js"></script>
+</body>
+
+
+
+<footer>
+    <hr>
+    <ul>
+        <li>FOLLOW US ON OUR SOCIAL MEDIA CHANNELS</li> <BR></BR>
+        <a href="https://www.facebook.com/">
+            <li><i class='bx bxl-facebook-circle'></i></li>
+        </a>
+        <a href="https://api.linkedin.com/login">
+            <li><i class='bx bxl-linkedin-square'></i></li>
+        </a>
+        <a href="https://www.instagram.com/">
+            <li><i class='bx bxl-instagram-alt'></i></li>
+        </a>
+    </ul>
+    <hr>
+    <ul class="menu">
+        <li class="menu-item">
+            <a href="donation.html">donation</a>
+        </li>
+        <li class="menu-item">
+            <a href="Volunteer.html">volunteer</a>
+        </li>
+        <li class="menu-item">
+            <a href="Project.html">projects</a>
+        </li>
+        <li class="menu-item">
+            <a href="contact.html">contact</a>
+        </li>
+        <li class="menu-item">
+            <a href="about.html">about</a>
+        </li>
+    </ul>
+    <br>
+    <b>
+        <a href="index.html"><i class='bx bxs-home'></i>Back to Home</a>
+        <p><i> <b> &copy; 2024 Ikhayalam</i></p>
+    </b>
+</footer>
+
+</html>
